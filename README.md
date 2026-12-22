@@ -276,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0146-lru-cache) |
 | [0383-ransom-note](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0383-ransom-note) |
 | [0560-subarray-sum-equals-k](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [1331-rank-transform-of-an-array](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
@@ -517,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0146-lru-cache) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
@@ -559,4 +561,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
