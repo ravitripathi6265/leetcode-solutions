@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0394-decode-string](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0394-decode-string) |
+| [0445-add-two-numbers-ii](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0445-add-two-numbers-ii) |
 | [0678-valid-parenthesis-string](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0441-arranging-coins](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0441-arranging-coins) |
+| [0445-add-two-numbers-ii](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -581,6 +583,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0146-lru-cache) |
+| [0445-add-two-numbers-ii](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0445-add-two-numbers-ii) |
 | [0460-lfu-cache](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0460-lfu-cache) |
 ## Doubly-Linked List
 |  |
