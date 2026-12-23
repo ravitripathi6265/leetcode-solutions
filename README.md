@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2262-total-appeal-of-a-string](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/2409-count-days-spent-together) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -282,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [1331-rank-transform-of-an-array](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
+| [2262-total-appeal-of-a-string](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
