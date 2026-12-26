@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0658-find-k-closest-elements](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
+| [0705-design-hashset](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1254-number-of-closed-islands](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
@@ -309,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0383-ransom-note) |
 | [0460-lfu-cache](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0460-lfu-cache) |
 | [0560-subarray-sum-equals-k](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0705-design-hashset](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [1331-rank-transform-of-an-array](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/1331-rank-transform-of-an-array) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
@@ -562,6 +564,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0146-lru-cache) |
 | [0380-insert-delete-getrandom-o1](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0460-lfu-cache](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0460-lfu-cache) |
+| [0705-design-hashset](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
@@ -584,6 +587,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Function
 |  |
 | ------- |
+| [0705-design-hashset](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [3934-smallest-unique-subarray](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
 ## Least Common Multiple
@@ -612,6 +616,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0146-lru-cache) |
 | [0445-add-two-numbers-ii](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0445-add-two-numbers-ii) |
 | [0460-lfu-cache](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0460-lfu-cache) |
+| [0705-design-hashset](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0706-design-hashmap) |
 ## Doubly-Linked List
 |  |
