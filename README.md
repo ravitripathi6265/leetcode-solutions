@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0441-arranging-coins](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0441-arranging-coins) |
 | [0658-find-k-closest-elements](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
+| [0875-koko-eating-bananas](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [1201-ugly-number-iii](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 | [0705-design-hashset](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0706-design-hashmap) |
+| [0875-koko-eating-bananas](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1254-number-of-closed-islands](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ravitripathi6265/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
